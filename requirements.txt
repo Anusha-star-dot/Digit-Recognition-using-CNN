@@ -1,0 +1,4 @@
+Tensorflow
+numpy
+sklearn
+classification_report, confusion_matrix
